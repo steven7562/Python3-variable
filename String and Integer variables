@@ -1,0 +1,13 @@
+# declare a varable and give it a value in python3
+
+# String variable
+My_string_variable = "this is a variable"
+
+# Integer variable
+My_integer_variable = 5
+
+# The stored value can now be called by using the variable name
+
+My_string_variable
+
+My_integer_variable
